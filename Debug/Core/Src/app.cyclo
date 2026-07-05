@@ -1,0 +1,4 @@
+../Core/Src/app.c:20:17:App_ReadAdcRaw	2
+../Core/Src/app.c:36:6:App_Init	1
+../Core/Src/app.c:42:13:App_SetPwmOutput	2
+../Core/Src/app.c:54:6:App_Loop	5
